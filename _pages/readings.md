@@ -5,10 +5,21 @@ author_profile: true
 
 ---
 
+
+Reading #21, 27 November 2026, 13-15:00 CEST
+------
+
+**Text:** Òké, T., Prey, R., & de Rijk, F. (2026). [Building music AI in Nigeria: Korin AI and the contradictions of GenAI](https://www.zotero.org/groups/6694789/music_technology_reading_group/collections/FX49S3RU/items/3VG9FIU8/collection). *AI & Society* 41:9269–9281.
+
+**Host:** Yerim <br>
+**Reader:** Yiren
+
+
+
 Reading #20, 30 October 2026, 13-15:00 CEST
 ------
 
-**Text:** Oh, Hee Sook (2024). [Is AI Music Beautiful? A Study of the AI Composition Model EVOM](https://www.zotero.org/groups/6694789/music_technology_reading_group/collections/FX49S3RU/items/EDKJ3CBQ/collection). *International Review of the Aesthetics and Sociology of Music* 55, no. 1: 139–58.
+**Text:** Oh, H. S. (2024). [Is AI Music Beautiful? A Study of the AI Composition Model EVOM](https://www.zotero.org/groups/6694789/music_technology_reading_group/collections/FX49S3RU/items/EDKJ3CBQ/collection). *International Review of the Aesthetics and Sociology of Music* 55, no. 1: 139–58.
 
 **Host:** Elin <br>
 **Reader:** Yerim
